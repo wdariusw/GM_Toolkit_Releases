@@ -1,10 +1,24 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  AutoUpdater.NET tikrina šį failą ir lygina <version> su programos versija.
+  SVARBU: <version> turi būti ta pati schema kaip BuildDateVersion (yy.M.d), pvz. 26.11.16.
+          Senas formatas (1.0.0.1) NEVEIKĖ - jis visada mažesnis už 26.x.x, todėl
+          atnaujinimas niekada nebūdavo pasiūlomas.
+
+  Išleidžiant naują versiją:
+    1) Sukompiliuoti Release (versija = kompiliavimo data yy.M.d).
+    2) Čia įrašyti tą pačią datą kaip <version> (turi būti DIDESNĖ už vartotojų turimą).
+    3) <url> turi rodyti į GM_J2534_Toolkit_Setup.exe (Inno Setup installerį).
+       AutoUpdater jį parsiunčia ir paleidžia; installeris uždaro seną programą, perrašo ir paleidžia naują.
+    4) mandatory=true  -> privalomas atnaujinimas (be "Vėliau").
+       mandatory=false -> paprastas (Yes/No).
+-->
 <item>
-    <version>1.0.0.1</version>
-    
-    <url>https://github.com/wdariusw/GM_Toolkit_Releases/releases/download/v1.0.0.0/GM_Toolkit_Release_TestRelease.zip</url>
-    
-    <changelog>https://github.com/wdariusw/GM_Toolkit_Releases/releases</changelog>
-    
-    <mandatory>false</mandatory>
+	<version>26.12.16</version>
+
+	<url>https://github.com/wdariusw/GM_Toolkit_Releases/releases/latest/download/GM_J2534_Toolkit_Setup.exe</url>
+
+	<changelog>https://github.com/wdariusw/GM_Toolkit_Releases/releases</changelog>
+
+	<mandatory>false</mandatory>
 </item>
