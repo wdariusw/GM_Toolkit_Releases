@@ -14,7 +14,7 @@
        mandatory=false -> paprastas (Yes/No).
 -->
 <item>
-	<version>26.12.27.2</version>
+	<version>26.12.27.3</version>
 
 	<url>https://github.com/wdariusw/GM_Toolkit_Releases/releases/latest/download/GM_J2534_Toolkit_Setup.exe</url>
 
@@ -22,7 +22,8 @@
 
 	<!-- "Kas naujo" tekstas, rodomas atnaujinimo lange. Rašomas automatiškai per
 	     publish-release.ps1 -Notes "...". Kiekviena eilutė - atskiras punktas. -->
-	<notes><![CDATA[- Release notes box test - if you can read this during update, the feature works.]]></notes>
+	<notes><![CDATA[- Added EEPROM EDITOR menu - BCM and ECM EEPROM dump decoding and editing.
+- Update window now shows what's new in each version.]]></notes>
 
 	<mandatory>false</mandatory>
 </item>
